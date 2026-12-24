@@ -1,4 +1,4 @@
-### Hey, I'm Parikshit 👋
+### Hey, I'm Parikshit 
 
 #### Computer Science student on weekdays 🎓, builder the rest of the time 🌙
 
